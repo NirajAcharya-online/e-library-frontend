@@ -27,7 +27,7 @@ const SingleBookPage = async ({
   if (!book) throw new Error("Book not found");
 
   return (
-    <div className="mx-auto grid max-w-6xl grid-cols-1 md:grid-cols-3 gap-10 px-5 py-5 md:min-h-[calc(100vh-80px)] items-center">
+    <div className="mx-auto grid max-w-6xl grid-cols-1 md:grid-cols-3 gap-10 px-5 py-5 md:min-h-[calc(100vh-150px)] items-center">
       <div className="md:col-span-2 pr-0 md:pr-10 text-primary-950">
         <h1 className="mb-3 text-3xl md:text-5xl font-bold leading-tight">
           {book.title}
